@@ -1,0 +1,7 @@
+/debian-vm/*.qcow2
+/debian-vm/*.img
+/debian-vm/*.iso
+/debian-vm/*.pid
+/debian-vm/*.log
+/debian-vm/user-data.generated
+/debian-vm/client-user-data.generated
